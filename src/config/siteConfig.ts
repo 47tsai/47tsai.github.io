@@ -13,7 +13,7 @@ export const siteConfig: SiteConfig = withUserConfig("site", {
 	site: "https://chi.qzz.io/",
 	base: "/",
 	title: "Chi",
-	subtitle: "不知道要寫什麼",
+	subtitle: "",
 	ogImage: "/logo/OG.webp",
 	// 电脑端顶栏标题与导航内容区域："left" 左对齐，"center" 居中。
 	topAppBar: {
@@ -58,7 +58,7 @@ export const siteConfig: SiteConfig = withUserConfig("site", {
 		homeText: {
 			enable: true,
 			title: "Chi",
-			subtitle: ["不知道要寫什麼"],
+			subtitle: [],
 			typewriter: {
 				enable: true,
 				speed: 100,

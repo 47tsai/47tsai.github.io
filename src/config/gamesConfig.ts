@@ -13,13 +13,11 @@ export const gamesConfig: GamesConfig = withUserConfig("games", {
 			key: "rpg",
 			label: "RPG",
 			icon: "material-symbols:shield-outline-rounded",
-			description: "角色扮演與劇情向遊戲",
 		},
 		{
 			key: "action-rpg",
 			label: "Action RPG",
 			icon: "material-symbols:swords-outline-rounded",
-			description: "動作與角色扮演",
 		},
 	],
 	// disabledIds: [],

@@ -9,7 +9,7 @@ export const announcementConfig: AnnouncementConfig = withUserConfig(
 	"announcement",
 	{
 		title: "", // 公告標題，填空使用 i18n 字串 Key.announcement
-		content: "不知道要寫什麼", // 公告內容
+		content: "", // 公告內容
 		closable: true, // 允許使用者關閉公告
 		link: {
 			enable: true, // 啟用連結

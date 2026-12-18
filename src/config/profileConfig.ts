@@ -8,7 +8,7 @@ import { withUserConfig } from "../utils/config-overlay.ts";
 export const profileConfig: ProfileConfig = withUserConfig("profile", {
 	avatar: "assets/images/demo-avatar.webp",
 	name: "齊",
-	bio: "不知道要寫什麼",
+	bio: "",
 	links: [
 		{
 			name: "GitHub",

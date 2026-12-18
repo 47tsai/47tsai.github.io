@@ -20,7 +20,8 @@
   "scripts": {
     "dev": "node scripts/content/sync.mjs && node scripts/icons/generate-local-icons.mjs && node scripts/images/generate-moment-thumbnails.mjs && astro dev",
     "start": "node scripts/content/sync.mjs && node scripts/icons/generate-local-icons.mjs && node scripts/images/generate-moment-thumbnails.mjs && astro dev",
-    "check": "astro check",
+    "check": "astro check && node --test tests/copy-guard.test.mjs",
+    "check:copy": "node --test tests/copy-guard.test.mjs",
     "content": "node scripts/content/cli.mjs",
     "content:status": "node scripts/content/status.mjs",
     "content:sync": "node scripts/content/sync.mjs",

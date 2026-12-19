@@ -11,7 +11,7 @@ export const projectsData: ProjectItem[] = [
 		icon: "material-symbols:web-rounded",
 		featured: true,
 		website: "https://chi.qzz.io/",
-		repository: "https://github.com/tsai97216/tsai97216.github.io",
+		repository: "https://github.com/47tsai/47tsai.github.io",
 		year: "2026",
 	},
 	{
@@ -23,7 +23,7 @@ export const projectsData: ProjectItem[] = [
 		technologies: ["JSON", "Cloudflare Workers", "GitHub"],
 		icon: "material-symbols:apps-rounded",
 		website: "https://altstore.chi.qzz.io/",
-		repository: "https://github.com/tsai97216/Altstore-Sources",
+		repository: "https://github.com/47tsai/Altstore-Sources",
 		year: "2026",
 	},
 	{
@@ -35,7 +35,7 @@ export const projectsData: ProjectItem[] = [
 		technologies: ["GitHub Pages", "Cloudflare", "R2"],
 		icon: "material-symbols:shopping-bag-outline-rounded",
 		website: "https://merch.chi.qzz.io/",
-		repository: "https://github.com/tsai97216/merch",
+		repository: "https://github.com/47tsai/merch",
 		year: "2026",
 	},
 	{

@@ -14,7 +14,7 @@ export const announcementConfig: AnnouncementConfig = withUserConfig(
 		link: {
 			enable: true, // 啟用連結
 			text: "我的 GitHub", // 連結文字
-			url: "https://github.com/tsai97216", // 連結 URL
+			url: "https://github.com/47tsai", // 連結 URL
 			external: true, // 外部連結
 		},
 	},

@@ -23,7 +23,7 @@ export const projectsData: ProjectItem[] = [
 		technologies: ["JSON", "Cloudflare Workers", "GitHub"],
 		icon: "material-symbols:apps-rounded",
 		website: "https://altstore.chi.qzz.io/",
-		repository: "https://github.com/47tsai/Altstore-Sources",
+		repository: "https://github.com/47tsai/chi-source",
 		year: "2026",
 	},
 	{

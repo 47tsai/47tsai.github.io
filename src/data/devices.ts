@@ -5,25 +5,14 @@ import type { DeviceItem } from "@/types/devicesConfig";
 
 export const devicesData: DeviceItem[] = [
 	{
-		id: "iphone-13-pro",
-		name: "iPhone 13 Pro",
-		brand: "Apple",
+		id: "poco-f9-ultra",
+		name: "POCO F9 Ultra",
+		brand: "POCO",
 		category: "mobile",
 		status: "active",
-		specs: "256GB",
+		specs: "16GB / 512GB",
 		description: "日常主要使用的手機。",
-		icon: "material-symbols:phone-iphone",
-		featured: true,
-	},
-	{
-		id: "ipad-air-5",
-		name: "iPad Air 5",
-		brand: "Apple",
-		category: "mobile",
-		status: "active",
-		specs: "64GB / 10.9 吋",
-		description: "主要用於閱讀與學習。",
-		icon: "material-symbols:tablet-mac-rounded",
+		icon: "material-symbols:phone-android",
 		featured: true,
 	},
 	{
@@ -31,11 +20,11 @@ export const devicesData: DeviceItem[] = [
 		name: "Swift 5 SF514-54-58VK",
 		brand: "Acer",
 		category: "desk",
-		status: "active",
+		status: "backup",
 		specs: "SF514-54-58VK",
-		description: "主要的 Windows 筆電。",
+		description: "Windows 筆電，2027 年才能再用。",
 		icon: "material-symbols:laptop-mac-rounded",
-		featured: true,
+		featured: false,
 	},
 ];
 
